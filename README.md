@@ -85,6 +85,10 @@
 
 如果这里帮你查到了设定、写出了台本，或者做出了视频，欢迎点一下右上角的 **Star ⭐**，方便以后找回来，也让更多同好看到这个项目。
 
+[![MJ 宇宙设定集的累计 Star 曲线，横轴为距首颗 Star 的天数](assets/images/star-history.png)](https://www.star-history.com/#merlinyan05/mj-universe-wiki&Timeline)
+
+*2026-12-09 快照，共 33 个 Star。点击图片打开交互曲线。*
+
 欢迎把仓库分享给 MJ宇宙观众、短视频创作者和喜欢翻评论区的乐子人。知道一个名字、一个梗或一条世界线，就可以从[提 Issue 或 PR](CONTRIBUTING.md)开始贡献。
 
 ## 许可与署名
