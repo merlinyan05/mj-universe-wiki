@@ -11,7 +11,7 @@
 
 ## Star 增长曲线
 
-[Star 增长曲线](images/star-history.png)用于 README 的「支持这个设定集」。数据取自 2026-12-09 的 GitHub 快照，共 33 个 Star，横轴为距首颗 Star 的天数。图由 [Star History](https://www.star-history.com/#merlinyan05/mj-universe-wiki&Timeline) 生成，入库版本减弱了红线与坐标轴的手绘抖动，并保留原服务署名。Star History 项目采用 [MIT 许可证](https://github.com/star-history/star-history/blob/main/LICENSE)，原图的第三方元素仍归各权利人。
+[Star 增长曲线](images/star-history.png)用于 README 的「支持这个设定集」，横轴为距首颗 Star 的天数。[GitHub Actions](../.github/workflows/star-history.yml) 每天获取 [Star History](https://www.star-history.com/#merlinyan05/mj-universe-wiki&Timeline) 的深色时间线，[渲染脚本](../scripts/render_star_history.py) 减弱红线与坐标轴的手绘抖动后生成 PNG，并保留原服务署名。拉取或渲染失败时沿用上一张图。Star History 项目采用 [MIT 许可证](https://github.com/star-history/star-history/blob/main/LICENSE)，原图的第三方元素仍归各权利人。
 
 ## 初始生成提示词
 
