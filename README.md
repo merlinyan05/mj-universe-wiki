@@ -22,7 +22,7 @@
 | 搭档、师生、CP 与关系未明的名字 | [人物关系](relationships/README.md) |
 | 这下玩大了、姓名接龙、蚁人去哪了 | [梗与口头禅](memes/README.md) |
 | emo 朋友圈、姓名攻防、整蛊反制 | [剧情套路](universes/patterns/README.md) |
-| 2026-12-11 调研更新：完美时间线、灭国栋跨平台、古一催更与近期热门 | [最新调研](docs/MJ_RESEARCH_NOTES.md#2026-12-11一小时近期热门原片调研) · [本轮来源](sources/README.md#2026-12-11时间线家庭日常与近期热门) |
+| 2026-12-15 调研更新：浣红霞的两种写法、火箭传话、恐怖宿舍和魔法学校 | [最新调研](docs/MJ_RESEARCH_NOTES.md#2026-12-15一小时热门视频调研) · [本轮来源](sources/README.md#2026-12-15家庭连载与热门短片) |
 | 原片与评论的链接、观察范围 | [来源记录](sources/README.md) |
 | MJ 名称、胖蜘蛛侠图像、校园分支、67 餐厅和父名梗传播，2026-12-11 更新 | [起源与传播史](docs/MJ_HISTORY.md) |
 | 调研方法与历史检索 | [调研笔记](docs/MJ_RESEARCH_NOTES.md) |
