@@ -11,6 +11,7 @@
 | emo 朋友圈、姓名攻防、反制 | [剧情套路](../universes/patterns/README.md) |
 | 原片、评论与核对范围 | [来源记录](../sources/README.md) |
 | 现实中的起源、传播节点与首创争议 | [起源与传播史](MJ_HISTORY.md) |
+| 各时段的热点话题与代表视频 | [热点视频时间线](MJ_TRENDS.md) |
 | 调研方法与历史检索结果 | [调研笔记](MJ_RESEARCH_NOTES.md) |
 
 ## 证据与版本
