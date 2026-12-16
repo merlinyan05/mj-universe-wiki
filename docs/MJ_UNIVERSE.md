@@ -22,7 +22,7 @@
 
 ## 2026-11-09新增入口
 
-- [人物行为与亲属版本](../characters/README.md)：信息位、成绩、教师、走读补给，新增贾维斯与命运博士。
+- [人物行为与亲属版本](../characters/README.md)：信息位、成绩、教师、走读补给，可对照[毁灭博士](../characters/毁灭博士.md)、[命运博士](../characters/命运博士.md)与[奇异博士](../characters/奇异博士.md)。
 - [校园新模式](../universes/校园宇宙/patterns/README.md)：账号误认、伪权威、资源分配与友情回扣。
 - [跨宇宙与题材客串](../universes/跨宇宙与客串.md)：共享人物与关系继承分开。
 - [本轮核对范围与待核](MJ_RESEARCH_NOTES.md)：源记录从R40递增，未入库第三方媒体与完整转写。
