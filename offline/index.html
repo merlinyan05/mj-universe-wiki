@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'">
+<title>MJ 宇宙设定集 · 复联一班同学录</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header class="top">
+  <button data-action="home" class="brand" aria-label="MJ 宇宙设定集首页">
+    <svg class="mark" viewBox="0 0 88 60" fill="none" stroke="currentColor" aria-hidden="true">
+      <path stroke-width="2" d="M80 13C46 -8 -10 17 7 43S92 49 84 23C80 5 40 5 20 16"/>
+      <path stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="m18 42 9-20 4 18 14-22-2 23 M54 18l17-3M65 18q-2 38-15 23"/>
+    </svg>
+    <span>宇宙设定集</span>
+  </button>
+  <nav aria-label="分类">
+    <button data-view="home">人物图鉴</button>
+    <button data-view="graph">关系图谱</button>
+    <button data-view="worlds">多元宇宙</button>
+    <button data-view="memes">经典梗库</button>
+  </nav>
+  <div class="tools">
+    <button class="search" data-action="search" aria-label="搜索全库"><i data-icon="search"></i><span>搜索全库</span><kbd>/</kbd></button>
+    <button class="tool" data-action="favorites" aria-label="我的收藏" title="我的收藏"><i data-icon="star"></i></button>
+    <button class="tool" data-action="about" aria-label="关于图鉴与使用说明" title="关于图鉴与使用说明"><i data-icon="info"></i></button>
+  </div>
+</header>
+<main id="stage"></main>
+<dialog id="overlay" aria-labelledby="dialogTitle"><div id="sheet"></div></dialog>
+<div role="status" id="notice"></div>
+<noscript>请使用启用了 JavaScript 的浏览器打开此离线图鉴。</noscript>
+<script id="data" type="application/json">%%DATA%%</script>
+<script>/*APP*/</script>
+</body></html>

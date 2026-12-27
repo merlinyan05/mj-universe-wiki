@@ -12,6 +12,12 @@
 
 不同作者和单集可以有不同版本。本资料库保留差异与出处，不替所有作品制定唯一正史。人物关系、亲属姓名和剧情机制均注明已知范围，欢迎纠错和补证。
 
+## 离线人物图鉴
+
+[下载《复联一班同学录》ZIP](https://github.com/merlinyan05/mj-universe-wiki/releases/latest/download/MJ-Universe-Campus.zip) · [界面预览](assets/images/atlas/preview.webp) · [查看发行记录](https://github.com/merlinyan05/mj-universe-wiki/releases) · [配图来源与本地构建](offline/README.md)
+
+解压后双击 `index.html`，用浏览器就能翻同学录、查人物关系和搜原片出处。按左右方向键切换人物，按 `/` 搜索。图鉴按发行时的资料打包，仓库里的条目会继续更新。
+
 ## 从这里开始
 
 | 想找什么 | 入口 |
