@@ -16,7 +16,7 @@ else:
 
 ROOT = Path(__file__).resolve().parents[1]
 NAME = "MJ-Universe-Campus"
-INSTRUCTIONS = """MJ 宇宙图鉴 · 同学录版
+INSTRUCTIONS = """MJ 宇宙图鉴 · 复联一班同学录版 V2
 
 请先解压整个压缩包，再用浏览器打开 index.html，无需安装软件。
 人物、关系、宇宙、经典梗和出处文字支持离线阅读。打开原视频或站外参考链接时需要联网。

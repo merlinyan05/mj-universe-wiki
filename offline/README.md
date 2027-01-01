@@ -6,6 +6,12 @@
 
 [下载离线图鉴 ZIP](https://github.com/merlinyan05/mj-universe-wiki/releases/latest/download/MJ-Universe-Campus.zip) 后解压，双击 `index.html` 阅读。
 
+## V2 读什么
+
+- 从[蚁人的毕业照](../sources/R376.md)、[查手机后的同学聚餐](../sources/R390.md)和[高数换卷](../sources/R391.md)读起。离线版在「经典梗库」的「追梗笔记」里提供这三条入口。
+- 关系图新增八组片例，包括星爵和卡魔拉的迎亲、火箭用蚁人定位灭霸、贾维斯替灭霸发卷。人物仍用原有的 30 份档案和配图，关系只对应标明的作者版本。
+- [发行记录](https://github.com/merlinyan05/mj-universe-wiki/releases)保留旧版。换文件夹后，原来的本地收藏可能不会自动带过来。
+
 ## 从源码构建
 
 在仓库根目录用 Python 3.9 或更高版本运行以下命令。构建只使用标准库，默认输出到同级 mj-wiki-dist 目录，避免将压缩包混入资料库。

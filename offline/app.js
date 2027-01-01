@@ -249,7 +249,7 @@ function drawPanel() {
       frame(
         '关于 MJ 宇宙设定集',
         `<article class="body prose">
-        <div class="kicker">MJ 宇宙同学录　·　复联一班</div>
+        <div class="kicker">MJ 宇宙同学录 V2　·　复联一班</div>
         <p>这是由社区整理的非官方离线图鉴。${names.length} 位人物、${edges.length} 组关系与 ${Object.keys(docs).length} 篇文档可以离线查阅。外链标有 ↗，打开原视频和站外参考需要联网。</p>
         <p>「复联一班」同学录借用校园短剧里的班名，收录的角色来自不同故事。照片下的手写批注是编者配文。影片、作者补充和评论共创分开记录。每段关系都能回到对应片例，不同作者的设定可以并存。</p>
         <h3>浏览图鉴</h3>

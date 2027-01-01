@@ -14,7 +14,7 @@
 
 ## 离线人物图鉴
 
-[下载《复联一班同学录》ZIP](https://github.com/merlinyan05/mj-universe-wiki/releases/latest/download/MJ-Universe-Campus.zip) · [界面预览](assets/images/atlas/preview.webp) · [查看发行记录](https://github.com/merlinyan05/mj-universe-wiki/releases) · [配图来源与本地构建](offline/README.md)
+[下载《复联一班同学录》V2 · ZIP](https://github.com/merlinyan05/mj-universe-wiki/releases/latest/download/MJ-Universe-Campus.zip) · [界面预览](assets/images/atlas/preview.webp) · [查看发行记录](https://github.com/merlinyan05/mj-universe-wiki/releases) · [配图来源与本地构建](offline/README.md)
 
 解压后双击 `index.html`，用浏览器就能翻同学录、查人物关系和搜原片出处。按左右方向键切换人物，按 `/` 搜索。图鉴按发行时的资料打包，仓库里的条目会继续更新。
 
@@ -28,7 +28,7 @@
 | 搭档、师生、CP 与关系未明的名字 | [人物关系](relationships/README.md) |
 | 这下玩大了、姓名接龙、蚁人去哪了 | [梗与口头禅](memes/README.md) |
 | emo 朋友圈、姓名攻防、整蛊反制 | [剧情套路](universes/patterns/README.md) |
-| 2026-12-31 更新｜小浣浣的小名、仅你可见、元旦晚会、杜姆摘面具 | [最新调研](docs/MJ_RESEARCH_NOTES.md#2026-12-31一小时热门视频调研) · [本轮来源](sources/README.md#2026-12-31跨年晚会与校园损友) |
+| 2027-01-01 更新｜蚁人的毕业照、跨年点名、查手机与高数换卷 | [最新调研](docs/MJ_RESEARCH_NOTES.md#2027-01-01一小时热门视频调研) · [本轮来源](sources/README.md#2027-01-01元旦与期末) |
 | 原片与评论的链接、观察范围 | [来源记录](sources/README.md) |
 | MJ 名称、胖蜘蛛侠图像、校园分支、67 餐厅和父名梗传播，2026-12-11 更新 | [起源与传播史](docs/MJ_HISTORY.md) |
 | 复联 5、雪夜三句话、四六级、67 餐厅等话题，同期作者分别怎么拍？ | [热点视频时间线](docs/MJ_TRENDS.md) |
